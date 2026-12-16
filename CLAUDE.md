@@ -1,6 +1,6 @@
 # KidsDoodle — project context
 
-Expo SDK 57 / React Native 0.86 / TypeScript strict. Drawing app for kids with parent PIN lock. Primary target: Android. Web is supported as a preview.
+Expo SDK 58 / React Native 0.88 / TypeScript strict. Drawing app for kids with parent PIN lock. Primary target: Android. Web is supported as a preview.
 
 ## File structure
 
