@@ -16,15 +16,15 @@
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "^2.2.0",
-    "expo": "~57.0.27",
+    "expo": "~57.0.34",
     "expo-constants": "~57.0.21",
-    "expo-crypto": "~57.0.3",
+    "expo-crypto": "~57.0.4",
     "expo-font": "~57.0.4",
     "expo-keep-awake": "~57.0.2",
-    "expo-linking": "~57.0.12",
+    "expo-linking": "~57.0.14",
     "expo-navigation-bar": "~57.0.3",
-    "expo-router": "~57.0.25",
-    "expo-splash-screen": "~57.0.9",
+    "expo-router": "~57.0.32",
+    "expo-splash-screen": "~57.0.12",
     "expo-status-bar": "~57.0.1",
     "react": "19.2.3",
     "react-dom": "19.2.3",
@@ -43,6 +43,14 @@
     "typescript": "~6.0.3"
   },
   "private": true,
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.13"
+    },
+    "css-select": {
+      "css-what": "^8.1.0"
+    }
+  },
   "expo": {
     "autolinking": {
       "android": {
