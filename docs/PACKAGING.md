@@ -23,7 +23,8 @@ update` reads that directory when building the self-hosted index.
 | `v1.0.0` | tagged and released — 93.8 MB universal APK |
 | `v1.0.2` | split per ABI, minified, libraries compressed, no permissions — 17–18 MB |
 | `v1.0.3` | tagged and released |
-| `v1.0.4` | Expo SDK 57 / React Native 0.86 — current |
+| `v1.0.4` | Expo SDK 57 / React Native 0.86 |
+| `v1.0.6` | Expo SDK 58 / React Native 0.88 — current |
 | Self-hosted repo | `lbellows/fdroid` live and publishing every release (repo URL below) |
 
 1.0.1 was never published — it existed only as a version string while the
